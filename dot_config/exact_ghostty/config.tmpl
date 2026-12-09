@@ -8,7 +8,7 @@ adjust-underline-thickness = -2
 adjust-box-thickness = -1
 confirm-close-surface = false
 shell-integration-features = ssh-env
-{{ if eq .chezmoi.os "linux" }}adjust-cell-height = -3{{ end }}
+{{ if eq .chezmoi.os "linux" }}adjust-cell-height = -3{{ else if eq .chezmoi.os "darwin" }}adjust-cell-height = -1{{ end }}
 gtk-titlebar = false
 gtk-single-instance = true
 gtk-tabs-location = bottom
