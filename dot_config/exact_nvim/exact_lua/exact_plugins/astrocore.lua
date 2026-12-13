@@ -76,6 +76,14 @@ return {
       },
     },
     commands = {},
+    mappings = {
+      n = {
+        ["<Esc>"] = {
+          function() vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace("nvim.multicursor"), 0, -1) end,
+          desc = "Clear multicursors",
+        },
+      },
+    },
     on_keys = {
       auto_hlsearch = {
         function(char)
