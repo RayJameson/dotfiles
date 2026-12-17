@@ -27,6 +27,7 @@ vim.filetype.add {
   extension = {
     tlua = "lua",
     rasi = "rasi",
+    j2 = "jinja",
   },
   pattern = {
     -- ["~/%.config/foo/.*"] = "fooscript",
